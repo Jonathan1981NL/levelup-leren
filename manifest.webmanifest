@@ -1,0 +1,14 @@
+{
+  "name": "LevelUp Leren",
+  "short_name": "LevelUp",
+  "description": "Een adaptieve educatieve gamewereld voor Dani, Zana en Lena.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071129",
+  "theme_color": "#0b1535",
+  "orientation": "any",
+  "icons": [
+    {"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

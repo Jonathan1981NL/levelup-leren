@@ -1,0 +1,10 @@
+LevelUp Leren GitHub-herstel 
+Gestart: Sat 07/25/2026 20:59:26.06 
+github.com
+  ✓ Logged in to github.com account Jonathan1981NL (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: gho_************************************
+  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'
+Initialized empty Git repository in C:/Users/Admin/Documents/GitHub/levelup-leren/.git/
+Switched to a new branch 'main'
